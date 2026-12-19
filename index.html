@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kart Racing - Jogos Online</title>
+
+   <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="logo">
+            <span class="logo-icon">🏎️</span>
+            <div>
+                <h1>KART <span>RACING</span></h1>
+                <p>O melhor da velocidade!</p>
+            </div>
+        </div>
+
+        <div class="topo-info">
+            <span>🏁 JOGOS DE CORRIDA</span>
+        </div>
+    </header>
+
+    <nav class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#jogo">Jogar</a>
+        <a href="#sobre">Sobre</a>
+    </nav>
+
+    <main>
+
+        <section class="apresentacao" id="inicio">
+
+            <div class="banner">
+                <span class="banner-label">JOGO EM DESTAQUE</span>
+
+                <h2>KART RACING</h2>
+
+                <p>Prepare seu kart e acelere rumo à vitória!</p>
+
+                <div class="banner-kart">🏎️💨</div>
+            </div>
+
+        </section>
+
+        <section class="conteudo" id="jogo">
+
+            <div class="titulo-secao">
+                <h2>🎮 KART RACING</h2>
+                <span>JOGUE AGORA!</span>
+            </div>
+
+            <div class="jogo-container">
+
+                <div class="jogo-menu" id="menu">
+
+                    <div class="jogo-preview">
+                        🏎️
+                    </div>
+
+                    <h3>PRONTO PARA CORRER?</h3>
+
+                    <p>
+                        Entre na pista, acelere e mostre
+                        suas habilidades!
+                    </p>
+
+                    <button id="startButton">
+                        ▶ INICIAR JOGO
+                    </button>
+
+                    <div class="controles">
+                        <span>🎮 CONTROLES</span>
+                        <p>Use as setas do teclado para dirigir.</p>
+                    </div>
+
+                </div>
+
+                <div id="game">
+
+                    <div class="game-header">
+                        <h2>🏁 KART RACING</h2>
+                        <span>● EM JOGO</span>
+                    </div>
+
+                    <div id="gameInfo">
+                        <p>VOLTA: <span id="lap">0</span></p>
+                        <p>TEMPO: <span id="timer">00:00</span></p>
+                    </div>
+
+                    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="sobre" id="sobre">
+
+            <h2>🏆 SOBRE O JOGO</h2>
+
+            <p>
+                Kart Racing é um jogo de corrida desenvolvido
+                em JavaScript. Prepare-se para acelerar!
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Kart Racing</p>
+        <p>Desenvolvido por Fabio</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
